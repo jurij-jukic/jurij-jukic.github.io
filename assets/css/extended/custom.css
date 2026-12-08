@@ -19,12 +19,8 @@
 }
 
 .home-info.first-entry {
-    min-height: 260px;
+    min-height: 0;
     margin-bottom: 1.5rem;
-}
-
-.home-info .entry-content {
-    margin-top: 2rem;
 }
 
 .home-info-title .social-icons a {

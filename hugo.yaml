@@ -50,7 +50,7 @@ params:
       url: "https://github.com/jurij-jukic"
 
   homeInfoParams:
-    Title: "Jurij's Thoughts on AI"
+    Title: "Jurij's Notes on AI"
 
 markup:
   highlight:
